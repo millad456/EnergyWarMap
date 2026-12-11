@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-10T21:35:29.828143+00:00",
+  "timestamp": "2026-12-11T22:37:45.626213+00:00",
   "lookback_days": 7,
-  "articles_fetched": 175,
+  "articles_fetched": 169,
   "incidents_extracted": 0,
   "incidents_appended": 0,
   "errors": []
